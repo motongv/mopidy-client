@@ -13,6 +13,7 @@ const ACTION_TYPES = {
     NETWORK_ACTION: "NetworkAction",
     NOTIFY_ACTION: "NotifyAction",
 };
+Object.freeze(ACTION_TYPES);
 
 const NETWORK_ACTIONS = NetworkActions.NETWORK_ACTIONS;
 const LIBRARY_ACTIONS = LibraryActions.LIBRARY_ACTIONS;
