@@ -6,12 +6,12 @@ import * as NetworkActions from "./NetworkActions";
 import * as NotifyActions from "./NotifyActions";
 
 const ACTION_TYPES = {
-    LIBRARY_ACTION: 1,
-    PLAYBACK_ACTION: 2,
-    TRACKLIST_ACTION: 3,
-    VIEW_ACTION: 4,
-    NETWORK_ACTION: 5,
-    NOTIFY_ACTION: 6,
+    LIBRARY_ACTION: "LibraryAction",
+    PLAYBACK_ACTION: "PlaybackAction",
+    TRACKLIST_ACTION: "TracklistAction",
+    VIEW_ACTION: "ViewAction",
+    NETWORK_ACTION: "NetworkAction",
+    NOTIFY_ACTION: "NotifyAction",
 };
 
 const NETWORK_ACTIONS = NetworkActions.NETWORK_ACTIONS;
